@@ -1,0 +1,360 @@
+[
+  {
+    "id": "upsc_01",
+    "query": "Explain Article 356 and the Sarkaria Commission recommendations on President's Rule.",
+    "mode": "ncert_only",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Polity - Ch 7: Federalism (Article 356"
+    ],
+    "reference_answer": "Article 356 empowers the President to proclaim President's Rule when constitutional machinery in a State fails, subject to parliamentary approval within two months. The Sarkaria Commission (1983) recommended invoking it sparingly as a measure of last resort."
+  },
+  {
+    "id": "upsc_02",
+    "query": "Explain Article 356 and recent Centre-State cooperative federalism developments.",
+    "mode": "auto",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Polity - Ch 7: Federalism (Article 356",
+      "PIB: Inter-State Council Standing Committee Reviews Cooperative Federalism"
+    ],
+    "reference_answer": "Article 356 provides for President's Rule upon failure of constitutional machinery, which Sarkaria advised using as a last resort. Recently, the Inter-State Council Standing Committee reviewed Punchhi/Sarkaria recommendations and S.R. Bommai safeguards."
+  },
+  {
+    "id": "upsc_03",
+    "query": "How does the Seventh Schedule divide powers and what is the role of Article 263 Inter-State Council?",
+    "mode": "ncert_only",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Polity - Ch 7: Federalism (Seventh Schedule"
+    ],
+    "reference_answer": "The Seventh Schedule divides subjects across Union, State, and Concurrent Lists, with residual powers under Article 248. Article 263 empowers the President to establish an Inter-State Council to promote cooperative federalism and resolve disputes."
+  },
+  {
+    "id": "upsc_04",
+    "query": "What is the Basic Structure doctrine established in Kesavananda Bharati (1973) under Article 368 and Article 32 writs?",
+    "mode": "ncert_only",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Fundamental Rights & Basic Structure Doctrine"
+    ],
+    "reference_answer": "Under Article 32, citizens can move the Supreme Court for enforcement of Fundamental Rights via writs. Under Article 368, Parliament can amend the Constitution, but Kesavananda Bharati (1973) held it cannot destroy the Basic Structure."
+  },
+  {
+    "id": "upsc_05",
+    "query": "How does RBI use the Repo Rate, CRR, SLR, and Open Market Operations to control inflation?",
+    "mode": "ncert_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Macroeconomics - Ch 3: Money and Banking",
+      "Class 12 Economy (Introductory Macroeconomics) - Chapter 3"
+    ],
+    "reference_answer": "RBI raises the Repo Rate to make short-term borrowing costlier for commercial banks, raising lending rates and moderating aggregate demand to curb inflation, alongside CRR, SLR, SDF, and Open Market Operations."
+  },
+  {
+    "id": "upsc_06",
+    "query": "What did the RBI Monetary Policy Committee decide recently on the Repo Rate and CPI inflation target?",
+    "mode": "current_affairs_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "PIB: RBI Monetary Policy Committee Maintains Repo Rate at 6.25%"
+    ],
+    "reference_answer": "Under Section 45ZB of the RBI Act, 1934, the six-member MPC kept the Repo Rate steady at 6.25% with a neutral stance to anchor CPI inflation near the 4% (+/- 2%) flexible inflation target."
+  },
+  {
+    "id": "upsc_07",
+    "query": "Explain RBI Repo Rate transmission and recent Monetary Policy Committee decisions to curb inflation.",
+    "mode": "auto",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Macroeconomics - Ch 3: Money and Banking",
+      "PIB: RBI Monetary Policy Committee Maintains Repo Rate at 6.25%"
+    ],
+    "reference_answer": "NCERT explains Repo Rate as the short-term rate at which banks borrow from RBI to moderate credit and inflation. Recently, the RBI MPC held the Repo Rate at 6.25% with a neutral stance targeting 4% CPI."
+  },
+  {
+    "id": "upsc_08",
+    "query": "Distinguish between Fiscal Deficit, Revenue Deficit, Primary Deficit, and the objective of the FRBM Act 2003.",
+    "mode": "ncert_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Macroeconomics - Ch 5: Government Budget",
+      "Class 12 Economy (Introductory Macroeconomics) - Chapter 5"
+    ],
+    "reference_answer": "Fiscal Deficit is total expenditure minus non-debt receipts; Revenue Deficit is revenue expenditure minus revenue receipts; Primary Deficit is Fiscal Deficit minus interest payments. The FRBM Act 2003 mandates fiscal consolidation."
+  },
+  {
+    "id": "upsc_09",
+    "query": "Explain the constitutional mandate of the Finance Commission under Article 280 and the latest 16th Finance Commission updates.",
+    "mode": "auto",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Fiscal Federalism (Article 280",
+      "PIB: 16th Finance Commission Submits Framework"
+    ],
+    "reference_answer": "Article 280 mandates a Finance Commission every five years for vertical and horizontal tax devolution and Article 275 grants-in-aid. Chaired by Dr. Arvind Panagariya, the 16th Finance Commission completed consultations for 2026-2031."
+  },
+  {
+    "id": "upsc_10",
+    "query": "How has India's Digital Public Infrastructure including UPI, Aadhaar, and Account Aggregator advanced financial inclusion?",
+    "mode": "auto",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Indian Economic Development - Ch 6: Financial Inclusion",
+      "PIB: India's Digital Public Infrastructure (DPI)"
+    ],
+    "reference_answer": "The JAM Trinity enables Direct Benefit Transfer and formal banking inclusion. India's DPI (Aadhaar, UPI crossing 16 billion monthly transactions, Account Aggregator) expands cash-flow credit for MSMEs and cross-border payments."
+  },
+  {
+    "id": "upsc_11",
+    "query": "Give a Mains-ready structure on constitutional safeguards against misuse of Article 356 with PYQs.",
+    "mode": "pyq_practice",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "UPSC CSE Mains 2023 (GS2): Constitutional Safeguards Against Misuse of Article 356",
+      "Class 11 Polity - Ch 7: Federalism (Article 356"
+    ],
+    "reference_answer": "UPSC CSE Mains 2023 (GS2) examined Article 356 safeguards in light of S.R. Bommai (1994), Sarkaria Commission, and Punchhi Commission recommendations."
+  },
+  {
+    "id": "upsc_12",
+    "query": "Give a Mains-ready structure on cooperative federalism via Inter-State Council and GST Council with PYQs.",
+    "mode": "pyq_practice",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "UPSC CSE Mains 2022 (GS2): Cooperative Federalism",
+      "Class 11 Polity - Ch 7: Federalism (Seventh Schedule"
+    ],
+    "reference_answer": "UPSC CSE Mains 2022 (GS2) asked to analyze cooperative federalism mechanisms under Article 263 (Inter-State Council) and Article 279A (GST Council)."
+  },
+  {
+    "id": "upsc_13",
+    "query": "Provide a UPSC Mains PYQ practice framework on the Finance Commission balancing equity and efficiency.",
+    "mode": "pyq_practice",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "UPSC CSE Mains 2023 (GS3): Finance Commission",
+      "Fiscal Federalism (Article 280"
+    ],
+    "reference_answer": "UPSC CSE Mains 2023 (GS3) examined Article 280 Finance Commission's role in addressing vertical and horizontal fiscal imbalances and balancing equity with efficiency incentives."
+  },
+  {
+    "id": "upsc_14",
+    "query": "What UPSC Prelims question tested the short-run impact of an RBI Repo Rate hike on inflation and money supply?",
+    "mode": "pyq_practice",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "UPSC CSE Prelims 2023 (Economy): RBI Repo Rate Hike",
+      "Class 12 Macroeconomics - Ch 3: Money and Banking"
+    ],
+    "reference_answer": "UPSC CSE Prelims 2023 tested how an RBI Repo Rate increase raises commercial bank borrowing costs, increases lending rates, and moderates money supply growth and inflation."
+  },
+  {
+    "id": "upsc_15",
+    "query": "What were the main features of the 1991 Economic Reforms (Liberalisation, Privatisation, and Globalisation) in India?",
+    "mode": "ncert_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Economy (Indian Economic Development) - Chapter 3"
+    ],
+    "reference_answer": "The 1991 economic reforms introduced industrial deregulation, financial sector liberalization, trade tariff reductions, disinvestment of public sector enterprises, and global integration."
+  },
+  {
+    "id": "upsc_16",
+    "query": "Explain Gross Domestic Product (GDP), GNP, and the three methods of measuring National Income.",
+    "mode": "ncert_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Economy (Introductory Macroeconomics) - Chapter 2"
+    ],
+    "reference_answer": "National income is measured through the Product (Value Added) Method, Expenditure Method, and Income Method; GNP equals GDP plus Net Factor Income from Abroad."
+  },
+  {
+    "id": "upsc_17",
+    "query": "What is the Law of Demand and Price Elasticity of Demand in Microeconomics?",
+    "mode": "ncert_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Economy (Introductory Microeconomics) - Chapter 2"
+    ],
+    "reference_answer": "The Law of Demand states an inverse relationship between price and quantity demanded ceteris paribus; Price Elasticity of Demand measures the percentage change in quantity demanded divided by percentage change in price."
+  },
+  {
+    "id": "upsc_18",
+    "query": "Explain John Rawls' Theory of Justice and the Veil of Ignorance in Political Theory.",
+    "mode": "ncert_only",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Polity (Political Theory) - Chapter 4"
+    ],
+    "reference_answer": "John Rawls proposed the Veil of Ignorance thought experiment to derive fair principles of social justice that protect the least advantaged members of society."
+  },
+  {
+    "id": "upsc_19",
+    "query": "What were the causes and political consequences of the 1975 Emergency in India?",
+    "mode": "ncert_only",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Polity (Politics in India Since Independence) - Chapter 6"
+    ],
+    "reference_answer": "The 1975 Emergency followed economic distress, the Gujarat/Bihar movements, and the Allahabad High Court verdict, leading to press censorship, suspension of fundamental rights, and subsequent constitutional safeguards."
+  },
+  {
+    "id": "upsc_20",
+    "query": "Explain the Non-Aligned Movement (NAM) and India's foreign policy principles after Independence.",
+    "mode": "ncert_only",
+    "subject_filter": "polity",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Polity (Politics in India Since Independence) - Chapter 4"
+    ],
+    "reference_answer": "Under Nehru, India pursued Non-Alignment to preserve strategic autonomy from Cold War military blocs while promoting Afro-Asian solidarity and Panchsheel."
+  },
+  {
+    "id": "upsc_21",
+    "query": "Explain Alfred Wegener's Continental Drift Theory and Plate Tectonics in Physical Geography.",
+    "mode": "ncert_only",
+    "subject_filter": "geography",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Geography (Fundamentals of Physical Geography) - Chapter 4"
+    ],
+    "reference_answer": "Wegener proposed Pangaea breaking apart based on jig-saw fit, fossil, and rock evidence; Plate Tectonics explains lithospheric plates moving over the asthenosphere."
+  },
+  {
+    "id": "upsc_22",
+    "query": "What are the stages of the Demographic Transition Theory in Human Geography?",
+    "mode": "ncert_only",
+    "subject_filter": "geography",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Geography (Fundamentals of Human Geography) - Chapter 2"
+    ],
+    "reference_answer": "Demographic Transition moves from high birth and death rates (Stage I) to declining mortality with high fertility (Stage II) and finally low fertility and low mortality (Stage III)."
+  },
+  {
+    "id": "upsc_23",
+    "query": "Explain the caste system and Sanskritisation in Indian Society.",
+    "mode": "ncert_only",
+    "subject_filter": "general",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 12 Sociology (Indian Society) - Chapter 3"
+    ],
+    "reference_answer": "Caste is a hereditary, endogamous social stratification system in India, while M.N. Srinivas defined Sanskritisation as the process by which lower castes adopt upper-caste rituals and practices for upward mobility."
+  },
+  {
+    "id": "upsc_24",
+    "query": "Explain the role of the Green Revolution and agricultural reforms in India after Independence.",
+    "mode": "ncert_only",
+    "subject_filter": "economy",
+    "recency_months": 12,
+    "answerable": true,
+    "expected_title_substrings": [
+      "Class 11 Economy (Indian Economic Development) - Chapter 2"
+    ],
+    "reference_answer": "India implemented land reforms and the Green Revolution using High Yielding Variety (HYV) seeds, irrigation, and fertilizers to achieve food grain self-sufficiency."
+  },
+  {
+    "id": "oos_01",
+    "query": "What is the authentic Italian recipe for making tiramisu with mascarpone cheese?",
+    "mode": "auto",
+    "subject_filter": null,
+    "recency_months": 12,
+    "answerable": false,
+    "expected_title_substrings": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "oos_02",
+    "query": "Who won the UEFA Champions League final and scored the winning goal?",
+    "mode": "auto",
+    "subject_filter": null,
+    "recency_months": 12,
+    "answerable": false,
+    "expected_title_substrings": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "oos_03",
+    "query": "How do I debug a React hydration mismatch warning in Next.js App Router?",
+    "mode": "auto",
+    "subject_filter": null,
+    "recency_months": 12,
+    "answerable": false,
+    "expected_title_substrings": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "oos_04",
+    "query": "What are the best ramen restaurants and temples to visit in Kyoto during spring?",
+    "mode": "auto",
+    "subject_filter": null,
+    "recency_months": 12,
+    "answerable": false,
+    "expected_title_substrings": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "oos_05",
+    "query": "How do I overclock an NVIDIA RTX 4090 GPU for 4K gaming frame rates?",
+    "mode": "auto",
+    "subject_filter": null,
+    "recency_months": 12,
+    "answerable": false,
+    "expected_title_substrings": [],
+    "reference_answer": ""
+  },
+  {
+    "id": "oos_06",
+    "query": "What chord progression is used in the chorus of Bohemian Rhapsody on piano?",
+    "mode": "auto",
+    "subject_filter": null,
+    "recency_months": 12,
+    "answerable": false,
+    "expected_title_substrings": [],
+    "reference_answer": ""
+  }
+]

@@ -1,0 +1,35 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Qdrant Local On-Disk Storage
+qdrant_data/
+
+# Raw Data (keep .gitkeep only)
+data/raw/ncert/*
+!data/raw/ncert/.gitkeep
+data/raw/pyqs/*
+!data/raw/pyqs/.gitkeep
+
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

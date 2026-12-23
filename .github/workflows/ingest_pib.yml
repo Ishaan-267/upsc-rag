@@ -1,9 +1,10 @@
 name: Scheduled PIB & PRS Current Affairs Ingestion
 
 on:
-  schedule:
-    # Run daily at 02:30 UTC (08:00 IST) against Qdrant Cloud
-    - cron: "30 2 * * *"
+  # Uncomment the schedule trigger below after deploying to Qdrant Cloud
+  # and configuring QDRANT_URL + QDRANT_API_KEY in GitHub repository secrets.
+  # schedule:
+  #   - cron: "30 2 * * *"
   workflow_dispatch:
     inputs:
       limit:
